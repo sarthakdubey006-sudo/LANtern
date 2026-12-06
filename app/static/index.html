@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#101713">
+    <title>LANtern | Local File Transfer</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="/" class="brand">
+            <span class="brand-icon">✳</span>
+            <span>LANtern</span>
+        </a>
+
+        <div class="connection">
+            <span class="status-dot" id="statusDot"></span>
+            <span id="connectionText">Checking connection...</span>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="hero">
+            <p class="eyebrow">YOUR PRIVATE NETWORK</p>
+            <h1>Your files.<br><span>Your network.</span></h1>
+            <p class="subtitle">
+                Transfer files between your devices.
+                No cloud. No unnecessary complications.
+            </p>
+        </section>
+
+        <section class="transfer-card">
+
+            <div class="card-heading">
+                <div>
+                    <h2>Send files</h2>
+                    <p>Select files from your device</p>
+                </div>
+                <span class="upload-icon">↑</span>
+            </div>
+
+            <label class="drop-zone" id="dropZone" for="fileInput">
+                <div class="cloud-icon">⇧</div>
+                <h3>Drop your files here</h3>
+                <p>or <span>browse files</span></p>
+                <small>Multiple files supported</small>
+            </label>
+
+            <input type="file" id="fileInput" multiple hidden>
+
+            <div id="fileSection" class="file-section hidden">
+                <div class="file-heading">
+                    <span>Selected files</span>
+                    <span id="fileCount">0 files</span>
+                </div>
+
+                <div id="fileList"></div>
+
+                <div class="file-footer">
+                    <span>Total size</span>
+                    <strong id="totalSize">0 B</strong>
+                </div>
+            </div>
+
+            <button id="uploadButton" class="upload-button" disabled>
+                Upload files <span>↗</span>
+            </button>
+
+            <p class="security-note">
+                <span>✦</span>
+                Files stay within your local network
+            </p>
+
+        </section>
+
+        <footer>
+            <p>LANtern <span>·</span> Built for your local network</p>
+            <p>Simple. Private. Direct.</p>
+        </footer>
+
+    </main>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
